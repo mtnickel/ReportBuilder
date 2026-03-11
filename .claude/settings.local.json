@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import PyQt6; print\\(''PyQt6 OK''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(./venv/Scripts/python.exe -c \":*)",
+      "Bash(for f in \"../sample deocuments/audiogram1.pdf\" \"../sample deocuments/AudiogramSample2.pdf\" \"../sample deocuments/audiogramsample3.pdf\")",
+      "Bash(do)",
+      "Bash(echo \"FILE: $f\")",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"$f\")",
+      "Bash(done)",
+      "Bash(PYTHONIOENCODING=utf-8 ./venv/Scripts/python.exe test_extractor.py \"../sample deocuments/audiogram1.pdf\")",
+      "Bash(PYTHONIOENCODING=utf-8 ./venv/Scripts/python.exe test_extractor.py \"../sample deocuments/AudiogramSample2.pdf\")",
+      "Bash(PYTHONIOENCODING=utf-8 ./venv/Scripts/python.exe test_extractor.py \"../sample deocuments/audiogramsample3.pdf\")",
+      "Bash(PYTHONIOENCODING=utf-8 ./venv/Scripts/python.exe -c \":*)",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"../sample deocuments/audiogram1.pdf\")",
+      "Bash(PYTHONIOENCODING=utf-8 ./venv/Scripts/python.exe test_extractor.py \"sample Input files/vincent2.pdf\")",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"sample Input files/Mark sample audio for claude March 9.pdf\")",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"sample Input files/vincent2.pdf\")",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"sample Input files/audiogram1.pdf\")",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"sample Input files/audiogramsample3.pdf\")",
+      "Bash(./venv/Scripts/python.exe test_extractor.py \"sample Input files/AudiogramSample2.pdf\")"
+    ]
+  }
+}

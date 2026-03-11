@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Sample/test PDF files (large binaries)
+hearing_report_builder/sample Input files/
+
+# Snip output files
+hearing_report_builder/sample Input files/outputs/
+
+# Windows shortcuts
+*.lnk
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Nested git repo (submodule-like)
+hearing_report_builder/.git

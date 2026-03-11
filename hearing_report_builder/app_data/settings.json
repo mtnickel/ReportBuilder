@@ -1,0 +1,33 @@
+{
+    "clinic_name": "Tsawwassen Hearing Centre",
+    "clinic_logo_path": "",
+    "audiogram_watch_folder": "",
+    "tympanometry_folder": "",
+    "otoscopy_images_folder": "",
+    "report_output_folder": "",
+    "physicians_csv_path": "",
+    "report_types": [
+        "Audiological Evaluation",
+        "Hearing Aid Consultation",
+        "Follow-Up Assessment",
+        "Cerumen Management",
+        "Client Summary"
+    ],
+    "default_image_labels": ["Right Ear", "Left Ear", "Right After", "Left After"],
+    "report_type_templates": {
+        "Audiological Evaluation": "template_standard.docx",
+        "Hearing Aid Consultation": "template_standard.docx",
+        "Follow-Up Assessment": "template_extended.docx",
+        "Cerumen Management": "template_cerumen.docx",
+        "Client Summary": "template_client_summary.docx"
+    },
+    "last_used": {
+        "transducer": "Insert Earphones",
+        "stimulus_warble": true,
+        "stimulus_pulse": false,
+        "test_reliability": "Good",
+        "report_type": "Audiological Evaluation",
+        "audiometer_name": "",
+        "clinician_id": ""
+    }
+}

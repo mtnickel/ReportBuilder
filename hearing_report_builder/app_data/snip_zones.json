@@ -1,0 +1,32 @@
+{
+    "audiogram": {
+        "label": "Audiogram Chart",
+        "source": "audiogram",
+        "page": 0,
+        "x0": 50,
+        "y0": 60,
+        "x1": 620,
+        "y1": 500,
+        "dpi": 200
+    },
+    "tympanogram_right": {
+        "label": "Tympanogram Right",
+        "source": "tympanometry",
+        "page": 0,
+        "x0": 30,
+        "y0": 30,
+        "x1": 380,
+        "y1": 320,
+        "dpi": 200
+    },
+    "tympanogram_left": {
+        "label": "Tympanogram Left",
+        "source": "tympanometry",
+        "page": 0,
+        "x0": 400,
+        "y0": 30,
+        "x1": 750,
+        "y1": 320,
+        "dpi": 200
+    }
+}

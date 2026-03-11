@@ -1,0 +1,28 @@
+[
+    {
+        "id": "1",
+        "name": "Kris Anderson",
+        "title": "Registered Audiologist",
+        "signature_image_path": "",
+        "defaults": {
+            "transducer": "Insert Earphones",
+            "stimulus_warble": true,
+            "stimulus_pulse": false,
+            "test_reliability": "Good",
+            "audiometer_name": ""
+        }
+    },
+    {
+        "id": "2",
+        "name": "Mark",
+        "title": "Hearing Instrument Practitioner",
+        "signature_image_path": "",
+        "defaults": {
+            "transducer": "Supra-aural Headphones",
+            "stimulus_warble": false,
+            "stimulus_pulse": true,
+            "test_reliability": "Good",
+            "audiometer_name": ""
+        }
+    }
+]
